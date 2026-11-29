@@ -1,92 +1,44 @@
 {
- "generated": "2026-11-22T15:51:04+00:00",
+ "generated": "2026-11-29T22:08:36+00:00",
  "season": "2026",
- "week": 11,
+ "week": 12,
  "league": "The Gulag",
- "projected": 106.2,
- "best": 141.7,
+ "projected": 130.1,
+ "best": 130.3,
  "issues": [
-  "**Quinshon Judkins** (RB) is on bye and will score 0.",
-  "**Omar Cooper Jr.** (WR) is OUT and will score 0.",
-  "**Elijah Ponder** (DL) is on bye and will score 0."
+  "**Colston Loveland** (TE) is OUT and will score 0."
  ],
  "moves": [
   {
-   "start": "Tony Pollard",
-   "bench": "Quinshon Judkins",
-   "gain": 19.0
-  },
-  {
-   "start": "Nico Collins",
-   "bench": "Omar Cooper Jr.",
-   "gain": 16.0
-  },
-  {
    "start": "Jaylen Warren",
-   "bench": "Quinshon Judkins",
-   "gain": 15.5
+   "bench": "Tony Pollard",
+   "gain": 0.2
   }
  ],
  "pickups": [
   {
-   "pos": "DL",
-   "name": "Carl Granderson",
-   "team": "NO",
-   "proj": 7.6
-  },
-  {
-   "pos": "DL",
-   "name": "Boye Mafe",
+   "pos": "TE",
+   "name": "Mike Gesicki",
    "team": "CIN",
-   "proj": 7.2
+   "proj": 9.2
   },
   {
-   "pos": "DL",
-   "name": "Tuli Tuipulotu",
-   "team": "LAC",
-   "proj": 7.0
-  },
-  {
-   "pos": "RB",
-   "name": "J.K. Dobbins",
-   "team": "DEN",
+   "pos": "TE",
+   "name": "Hunter Henry",
+   "team": "NE",
    "proj": 8.1
   },
   {
-   "pos": "RB",
-   "name": "Alvin Kamara",
-   "team": "NO",
-   "proj": 7.9
-  },
-  {
-   "pos": "RB",
-   "name": "Samaje Perine",
-   "team": "CIN",
-   "proj": 7.1
-  },
-  {
-   "pos": "WR",
-   "name": "Adonai Mitchell",
-   "team": "NYJ",
-   "proj": 11.0
-  },
-  {
-   "pos": "WR",
-   "name": "Caleb Douglas",
-   "team": "MIA",
-   "proj": 10.2
-  },
-  {
-   "pos": "WR",
-   "name": "Xavier Hutchinson",
+   "pos": "TE",
+   "name": "Dalton Schultz",
    "team": "HOU",
-   "proj": 9.5
+   "proj": 8.1
   }
  ],
  "matchup": {
-  "opponent": "Back 2 Back",
-  "you": 106.2,
-  "them": 137.4,
-  "win": 0.13
+  "opponent": "steth427",
+  "you": 130.1,
+  "them": 125.0,
+  "win": 0.57
  }
 }
