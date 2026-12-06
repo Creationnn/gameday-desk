@@ -1,44 +1,49 @@
 {
- "generated": "2026-11-29T22:08:36+00:00",
+ "generated": "2026-12-06T22:21:28+00:00",
  "season": "2026",
- "week": 12,
+ "week": 13,
  "league": "The Gulag",
- "projected": 130.1,
- "best": 130.3,
+ "projected": 104.7,
+ "best": 125.0,
  "issues": [
-  "**Colston Loveland** (TE) is OUT and will score 0."
+  "**Jayden Daniels** (QB) is OUT and will score 0."
  ],
  "moves": [
   {
+   "start": "Kirk Cousins",
+   "bench": "Jayden Daniels",
+   "gain": 15.9
+  },
+  {
    "start": "Jaylen Warren",
-   "bench": "Tony Pollard",
-   "gain": 0.2
+   "bench": "Jayden Daniels",
+   "gain": 13.7
   }
  ],
  "pickups": [
   {
-   "pos": "TE",
-   "name": "Mike Gesicki",
-   "team": "CIN",
-   "proj": 9.2
+   "pos": "QB",
+   "name": "Joe Milton",
+   "team": "PHI",
+   "proj": 16.3
   },
   {
-   "pos": "TE",
-   "name": "Hunter Henry",
-   "team": "NE",
-   "proj": 8.1
+   "pos": "QB",
+   "name": "Baker Mayfield",
+   "team": "TB",
+   "proj": 14.7
   },
   {
-   "pos": "TE",
-   "name": "Dalton Schultz",
-   "team": "HOU",
-   "proj": 8.1
+   "pos": "QB",
+   "name": "Justin Herbert",
+   "team": "LAC",
+   "proj": 11.9
   }
  ],
  "matchup": {
-  "opponent": "steth427",
-  "you": 130.1,
-  "them": 125.0,
-  "win": 0.57
+  "opponent": "They Forgot About Trey",
+  "you": 104.7,
+  "them": 117.8,
+  "win": 0.3
  }
 }
