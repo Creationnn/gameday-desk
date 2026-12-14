@@ -1,49 +1,28 @@
 {
- "generated": "2026-12-06T22:21:28+00:00",
+ "generated": "2026-12-14T05:39:07+00:00",
  "season": "2026",
- "week": 13,
+ "week": 14,
  "league": "The Gulag",
- "projected": 104.7,
- "best": 125.0,
- "issues": [
-  "**Jayden Daniels** (QB) is OUT and will score 0."
- ],
+ "projected": 125.1,
+ "best": 132.9,
+ "issues": [],
  "moves": [
   {
    "start": "Kirk Cousins",
    "bench": "Jayden Daniels",
-   "gain": 15.9
+   "gain": 0.1
   },
   {
-   "start": "Jaylen Warren",
-   "bench": "Jayden Daniels",
-   "gain": 13.7
+   "start": "Zay Flowers",
+   "bench": "Malachi Fields",
+   "gain": 7.7
   }
  ],
- "pickups": [
-  {
-   "pos": "QB",
-   "name": "Joe Milton",
-   "team": "PHI",
-   "proj": 16.3
-  },
-  {
-   "pos": "QB",
-   "name": "Baker Mayfield",
-   "team": "TB",
-   "proj": 14.7
-  },
-  {
-   "pos": "QB",
-   "name": "Justin Herbert",
-   "team": "LAC",
-   "proj": 11.9
-  }
- ],
+ "pickups": [],
  "matchup": {
-  "opponent": "They Forgot About Trey",
-  "you": 104.7,
-  "them": 117.8,
-  "win": 0.3
+  "opponent": "dpetezz97",
+  "you": 125.1,
+  "them": 108.2,
+  "win": 0.74
  }
 }
