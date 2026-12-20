@@ -1,28 +1,23 @@
 {
- "generated": "2026-12-14T05:39:07+00:00",
+ "generated": "2026-12-20T19:17:22+00:00",
  "season": "2026",
- "week": 14,
+ "week": 15,
  "league": "The Gulag",
- "projected": 125.1,
- "best": 132.9,
+ "projected": 130.2,
+ "best": 137.9,
  "issues": [],
  "moves": [
   {
-   "start": "Kirk Cousins",
-   "bench": "Jayden Daniels",
-   "gain": 0.1
-  },
-  {
    "start": "Zay Flowers",
    "bench": "Malachi Fields",
-   "gain": 7.7
+   "gain": 7.6
   }
  ],
  "pickups": [],
  "matchup": {
-  "opponent": "dpetezz97",
-  "you": 125.1,
-  "them": 108.2,
-  "win": 0.74
+  "opponent": "Team Goonstronaut",
+  "you": 130.2,
+  "them": 111.3,
+  "win": 0.76
  }
 }
