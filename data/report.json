@@ -1,23 +1,19 @@
 {
- "generated": "2026-12-20T19:17:22+00:00",
+ "generated": "2026-12-27T19:41:34+00:00",
  "season": "2026",
- "week": 15,
+ "week": 16,
  "league": "The Gulag",
- "projected": 130.2,
- "best": 137.9,
- "issues": [],
- "moves": [
-  {
-   "start": "Zay Flowers",
-   "bench": "Malachi Fields",
-   "gain": 7.6
-  }
+ "projected": 136.7,
+ "best": 136.7,
+ "issues": [
+  "**Jacob Rodriguez** (LB) is listed **Questionable**. Check before kickoff."
  ],
+ "moves": [],
  "pickups": [],
  "matchup": {
-  "opponent": "Team Goonstronaut",
-  "you": 130.2,
-  "them": 111.3,
-  "win": 0.76
+  "opponent": "TOM BRAZY",
+  "you": 136.7,
+  "them": 108.2,
+  "win": 0.86
  }
 }
